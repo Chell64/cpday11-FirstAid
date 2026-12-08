@@ -6,9 +6,6 @@
 
 面向酷派阔直板 **COOL X Wide（CPDAY11）** 的独立系统急救与原厂恢复工具项目（已从 [Chell64/cpday11-coloros17](https://github.com/Chell64/cpday11-coloros17) 独立拆分）。
 
-> [!WARNING]
-> **当前已迁移的历史版本（FirstAid-V1 / FirstAid-V2 / FirstAid-V3）均已标记为异常归档，仅供历史参考与排查，请留意版本状态说明。**
-
 ## 下载
 
 - [Releases 下载](https://github.com/Chell64/cpday11-FirstAid/releases)
