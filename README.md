@@ -4,14 +4,13 @@
 
 # COOL X Wide（CPDAY11）系统急救包 FirstAid
 
-面向酷派阔直板 **COOL X Wide（CPDAY11）** 的独立系统急救与原厂恢复工具项目（已从 [Chell64/cpday11-coloros17](https://github.com/Chell64/cpday11-coloros17) 独立拆分）。
+面向酷派阔直板 **COOL X Wide（CPDAY11）** 的独立系统急救与原厂恢复工具项目。
 
 ## 下载
 
-- [Releases 下载](https://github.com/Chell64/cpday11-FirstAid/releases)
-- ColorOS 17 刷机包主仓请前往：[Chell64/cpday11-coloros17](https://github.com/Chell64/cpday11-coloros17)
+[Releases 下载](https://github.com/Chell64/cpday11-FirstAid/releases)
 
-下载对应版本的 7z 分卷、Windows 刷写工具包（如该版本单独提供）与 SHA-256 校验清单，校验无误后按对应 Release 页面说明操作。
+下载对应版本的 7z 分卷与 SHA-256 校验清单，校验无误后按对应 Release 页面说明操作。
 
 ## 刷入前
 
